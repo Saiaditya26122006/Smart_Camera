@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.env
+.elasticbeanstalk/
+demo1_home.html
+demo_screenshot.html
